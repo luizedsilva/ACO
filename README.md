@@ -39,6 +39,7 @@ Exemplos: `cidades.txt`, `20cidades.txt`, `att48.txt`, `berlin52.txt`, `bier127.
 | `Parametros`      | Parâmetros validados do ACO                                        |
 | `Mapa`, `Cidade`  | Leitura do arquivo, distâncias e vizinhos mais próximos            |
 | `Formiga`         | Roteiro, cidades visitadas e comprimento                           |
+
 ## Licença
 
 MIT — veja [LICENSE](LICENSE).
