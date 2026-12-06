@@ -1,0 +1,40 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "ant: compile",
+      "type": "shell",
+      "command": "ant",
+      "args": ["compile"],
+      "group": "build",
+      "problemMatcher": "$javac"
+    },
+    {
+      "label": "ant: jar",
+      "type": "shell",
+      "command": "ant",
+      "args": ["jar"],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": "$javac"
+    },
+    {
+      "label": "ant: run",
+      "type": "shell",
+      "command": "ant",
+      "args": ["run"],
+      "group": "none",
+      "problemMatcher": []
+    },
+    {
+      "label": "ant: clean",
+      "type": "shell",
+      "command": "ant",
+      "args": ["clean"],
+      "group": "none",
+      "problemMatcher": []
+    }
+  ]
+}

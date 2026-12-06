@@ -1,0 +1,25 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "ACO (interface gráfica)",
+      "request": "launch",
+      "mainClass": "aco.Main",
+      "preLaunchTask": "ant: compile",
+      "classPaths": ["${workspaceFolder}/build/classes"],
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "type": "java",
+      "name": "ACO (terminal, berlin52)",
+      "request": "launch",
+      "mainClass": "aco.Main",
+      "args": ["--cli", "berlin52.txt"],
+      "preLaunchTask": "ant: compile",
+      "classPaths": ["${workspaceFolder}/build/classes"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    }
+  ]
+}

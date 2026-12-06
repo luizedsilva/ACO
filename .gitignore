@@ -1,0 +1,9 @@
+# Saída de build (ant / NetBeans)
+build/
+dist/
+
+# Saída da extensão Java do VS Code
+bin/
+
+# Configurações locais do NetBeans
+nbproject/private/

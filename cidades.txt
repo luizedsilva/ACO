@@ -1,0 +1,33 @@
+10
+212
+154
+Itajuba
+80
+100
+Maria da Fe
+55
+135
+Piranguinho
+92
+125
+Sao Jose dos Campos
+118
+146
+Campinas
+2
+2
+Carmo de Minas
+126
+33
+Pouso Alegre
+34
+11
+Belo Horizonte
+212
+24
+Santa Rita do Sapucai
+112
+23
+Cruzeiro
+59
+154
